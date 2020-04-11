@@ -3,8 +3,8 @@
 Resource | Link | public or vpn | Credentials | Comments
 ---------|------|---------------|-------------|---------
 Admin Portal (Back office) | https://demo.mavn.ch | public | user with view access:<br> viewer.user@mavn.ch <br> String1! |
-Admin API | https://admin-api.mavn.ch/swagger/ui/index.html | public | 
-Customer API | https://customer-api.mavn.ch/swagger/ui/index.html | public | 
+Admin API | API link: https://admin-api.mavn.ch/api<br> Swagger link: https://admin-api.mavn.ch/swagger/ui/index.html | public | 
+Customer API | API link: https://customer-api.mavn.ch/api<br> Swagger link: https://customer-api.mavn.ch/swagger/ui/index.html | public | 
 Partner API | url??? | public | 
 WAMP | url??? | public |
 Service site | http://cutomer-website.mavn.ch | public |
