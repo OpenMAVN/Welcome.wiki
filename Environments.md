@@ -1,5 +1,3 @@
-# Environment links
-
 ## Public links
 
 Resource | Link | Credentials 
