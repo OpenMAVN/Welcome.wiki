@@ -5,7 +5,7 @@ Resource | Link | Credentials
 Admin Portal (Back office) | https://demo.mavn.ch | register as a new SME<br> or <br>use admin user with view access:<br> viewer.user@mavn.ch <br> String1! |
 Admin API | API link: https://admin-api.mavn.ch/api<br> Swagger link: https://admin-api.mavn.ch/swagger/ui/index.html  
 Customer API | API link: https://customer-api.mavn.ch/api<br> Swagger link: https://customer-api.mavn.ch/swagger/ui/index.html | 
-Partner API | not deployed yet | 
+Partner API | API link: https://partner-api.mavn.ch/api<br> Swagger link: https://partner-api.mavn.ch/swagger/ui/index.html | 
 WAMP | wss://customer-api-ws.mavn.ch/ws |
 Service site for customers | https://customer-website.mavn.ch |
 
