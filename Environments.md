@@ -1,3 +1,7 @@
+# **OUTDATED**
+***
+
+
 ## Public links
 
 Resource | Link | Credentials 
@@ -26,3 +30,7 @@ Settings service | http://settingsv2.settings.svc.cluster.local/home/repository 
 Kube dashboard | http://kubernetes-dashboard.kube-system.svc.cluster.local/#!/pod?namespace=_all |
 
 
+
+***
+
+***
